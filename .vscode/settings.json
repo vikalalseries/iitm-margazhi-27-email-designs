@@ -1,0 +1,9 @@
+{
+    "css.lint.validProperties": [
+        "supported-color-schemes",
+        "mso-table-lspace",
+        "mso-table-rspace",
+        "mso-padding-alt",
+        "mso-hide"
+    ]
+}

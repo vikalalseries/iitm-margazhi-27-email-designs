@@ -33,17 +33,6 @@
             supported-color-schemes: light dark;
         }
 
-        /*
-           Colour system
-           Pink   #FF69AF  frames and accents
-           Rose   #B81D6B  pink text on cream
-           Purple #4A145E  headings, primary button
-           Plum   #1D0826  header and footer
-           Ink    #2B1836  body text
-           Cream  #FBF1E7  paper background
-        */
-
-        /* Resets */
         body,
         table,
         td,
@@ -77,7 +66,6 @@
             color: inherit;
         }
 
-        /* Textures */
         .cloth-bg {
             background-color: #320E44 !important;
             background-image: url('assets_v4/margazhi27v4_cloth_tile.png') !important;
@@ -90,7 +78,6 @@
             background-repeat: repeat !important;
         }
 
-        /* CTA hover */
         .btn-primary:hover {
             background-color: #B81D6B !important;
             background-image: linear-gradient(#B81D6B, #B81D6B) !important;
@@ -101,7 +88,6 @@
             background-image: linear-gradient(#FFE0EE, #FFE0EE) !important;
         }
 
-        /* Dark Mode Overrides (Preserves Brand Colors) */
         @media (prefers-color-scheme: dark) {
             .cloth-bg {
                 background-color: #320E44 !important;
@@ -161,7 +147,6 @@
             }
         }
 
-        /* Outlook.com / Office 365 Dark Mode Protection */
         [data-ogsc] .t-ink,
         [data-ogsb] .t-ink {
             color: #2B1836 !important;
@@ -210,7 +195,6 @@
             background-image: url('assets_v4/margazhi27v4_paper_tile.png') !important;
         }
 
-        /* Mobile Breakpoints */
         @media screen and (max-width: 600px) {
             .outer-pad {
                 padding: 10px 4px !important;
@@ -261,7 +245,6 @@
             }
         }
 
-        /* Very narrow phones: stack the two buttons */
         @media screen and (max-width: 359px) {
             .btn-cell {
                 display: block !important;
@@ -279,18 +262,12 @@
 <body bgcolor="#320E44" background="assets_v4/margazhi27v4_cloth_tile.png" class="cloth-bg"
     style="margin:0; padding:0; background-color:#320E44; background-image:url('assets_v4/margazhi27v4_cloth_tile.png'); background-repeat:repeat; -webkit-font-smoothing:antialiased;">
 
-    <!-- ════════════════════════════════════
-         PREHEADER (hidden preview text)
-    ════════════════════════════════════ -->
     <div style="display:none; max-height:0; overflow:hidden; font-size:1px; line-height:1px; color:#320E44; opacity:0;">
         Registrations for Paradox in Margazhi '27 are now open. Explore the Sports, Cultural and Technical events and
         register today.
         &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
     </div>
 
-    <!-- ════════════════════════════════════
-         OUTERMOST WRAPPER TABLE
-    ════════════════════════════════════ -->
     <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#320E44"
         background="assets_v4/margazhi27v4_cloth_tile.png" class="cloth-bg"
         style="background-color:#320E44; background-image:url('assets_v4/margazhi27v4_cloth_tile.png'); background-repeat:repeat;">
@@ -301,29 +278,23 @@
                 <table role="presentation" width="600" align="center" border="0" cellpadding="0" cellspacing="0"><tr><td>
                 <![endif]-->
 
-                <!-- FRAME 1: Pink outer ring -->
                 <table role="presentation" class="main-card pink-frame" border="0" cellpadding="0" cellspacing="0"
                     width="600" bgcolor="#FF69AF"
                     style="max-width:600px; width:100%; background-color:#FF69AF; border-radius:6px; box-shadow: 0 20px 50px rgba(0,0,0,0.55), 0 4px 12px rgba(0,0,0,0.3); overflow:hidden;">
                     <tr>
                         <td style="padding: 5px;" bgcolor="#FF69AF">
 
-                            <!-- FRAME 2: Purple inner ring -->
                             <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0"
                                 bgcolor="#4A145E" class="purple-frame"
                                 style="background-color:#4A145E; border-radius:4px;">
                                 <tr>
                                     <td style="padding: 4px;" bgcolor="#4A145E">
 
-                                        <!-- FRAME 3: Cream paper canvas with dashed inset -->
                                         <table role="presentation" width="100%" border="0" cellpadding="0"
                                             cellspacing="0" bgcolor="#FBF1E7"
                                             background="assets_v4/margazhi27v4_paper_tile.png" class="paper-bg"
                                             style="background-color:#FBF1E7; background-image:url('assets_v4/margazhi27v4_paper_tile.png'); background-repeat:repeat; border: 2px dashed #C98BAE; border-radius:2px; overflow:hidden;">
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   HEADER BAR                 │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td align="center" bgcolor="#1D0826" class="plum-bar"
                                                     style="background-color:#1D0826; background-image:linear-gradient(#1D0826, #1D0826); padding: 11px 16px 9px 16px; border-bottom: 2px solid #FF69AF;">
@@ -338,9 +309,6 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   LOGO BANNER                │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td bgcolor="#1D0826" style="background-color:#1D0826; font-size:0; line-height:0;">
                                                     <a href="https://www.iitmparadox.org/" target="_blank"
@@ -352,7 +320,6 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- Category ribbon -->
                                             <tr>
                                                 <td align="center" bgcolor="#FF69AF" class="pink-frame"
                                                     style="background-color:#FF69AF; background-image:linear-gradient(#FF69AF, #FF69AF); padding:0; border-top: 2px solid #F8E9D9; border-bottom: 3px solid #4A145E; font-size:0; line-height:0;">
@@ -362,15 +329,11 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   MAIN BODY — CREAM PAPER    │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td class="body-pad paper-bg" align="center" bgcolor="#FBF1E7"
                                                     background="assets_v4/margazhi27v4_paper_tile.png"
                                                     style="background-color:#FBF1E7; background-image:url('assets_v4/margazhi27v4_paper_tile.png'); background-repeat:repeat; padding: 28px 24px 26px 24px;">
 
-                                                    <!-- Headline (Teko Bold graphic) -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%" style="margin-bottom:12px;">
                                                         <tr>
@@ -383,13 +346,11 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- Divider -->
                                                     <div class="t-rose"
                                                         style="color:#B81D6B; -webkit-text-fill-color:#B81D6B; font-size:13px; letter-spacing:3px; margin-bottom:22px; line-height:1;">
                                                         ━━━━ &nbsp;◆&nbsp; ━━━━
                                                     </div>
 
-                                                    <!-- Announcement Body Copy -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%"
                                                         style="max-width:500px; margin:0 auto 26px auto;">
@@ -433,7 +394,6 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- ── CATEGORY POSTERS ── -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%"
                                                         style="max-width:512px; margin:0 auto 24px auto; table-layout:fixed;">
@@ -480,7 +440,6 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- Festival Date Badge -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%" style="margin-bottom:26px;">
                                                         <tr>
@@ -493,11 +452,9 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- ── CTA BUTTONS: Register Now + Explore Events ── -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" align="center" style="margin:0 auto 26px auto;">
                                                         <tr>
-                                                            <!-- Primary -->
                                                             <td class="btn-cell" align="center" valign="middle"
                                                                 style="padding:0 8px;">
                                                                 <table role="presentation" class="btn-table" border="0"
@@ -513,7 +470,6 @@
                                                                     </tr>
                                                                 </table>
                                                             </td>
-                                                            <!-- Secondary -->
                                                             <td class="btn-cell" align="center" valign="middle"
                                                                 style="padding:0 8px;">
                                                                 <table role="presentation" class="btn-table" border="0"
@@ -532,7 +488,6 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- ── SIGN-OFF ── -->
                                                     <p class="t-ink"
                                                         style="font-family:'Brake', 'Khand', 'Trebuchet MS', Arial, sans-serif; font-size:18px; font-weight:500; color:#2B1836; -webkit-text-fill-color:#2B1836; line-height:1.3; margin:0; text-align:center;">
                                                         Warm regards,
@@ -551,14 +506,10 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   FOOTER                     │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td align="center" bgcolor="#1D0826" class="plum-bar"
                                                     style="background-color:#1D0826; background-image:linear-gradient(#1D0826, #1D0826); padding: 22px 12px 20px 12px; border-top: 3px solid #FF69AF;">
 
-                                                    <!-- Social pill-links -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" style="margin-bottom:16px;">
                                                         <tr>
@@ -599,13 +550,13 @@
                                                 </td>
                                             </tr>
 
-                                        </table><!-- /frame 3 -->
+                                        </table>
                                     </td>
                                 </tr>
-                            </table><!-- /frame 2 -->
+                            </table>
                         </td>
                     </tr>
-                </table><!-- /frame 1 / poster -->
+                </table>
 
                 <!--[if mso]>
                 </td></tr></table>

@@ -27,7 +27,6 @@
             supported-color-schemes: light dark;
         }
 
-        /* Resets */
         body,
         table,
         td,
@@ -57,7 +56,6 @@
             color: inherit;
         }
 
-        /* Textures */
         .navy-bg {
             background-color: #053469 !important;
             background-image: url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png') !important;
@@ -70,7 +68,6 @@
             background-repeat: repeat !important;
         }
 
-        /* Dark Mode Overrides (Preserves Brand Colors) */
         @media (prefers-color-scheme: dark) {
             .navy-bg {
                 background-color: #053469 !important;
@@ -88,7 +85,6 @@
 
         }
 
-        /* Outlook.com / Office 365 Dark Mode Protection */
         [data-ogsc] .paper-bg,
         [data-ogsb] .paper-bg {
             background-color: #F8E9D9 !important;
@@ -101,7 +97,6 @@
             background-image: url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png') !important;
         }
 
-        /* Mobile Breakpoints */
         @media screen and (max-width: 600px) {
             .outer-pad {
                 padding: 10px 4px !important;
@@ -129,18 +124,12 @@
 <body bgcolor="#053469" background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png" class="navy-bg"
     style="margin:0; padding:0; background-color:#053469; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png'); background-repeat:repeat; -webkit-font-smoothing:antialiased;">
 
-    <!-- ════════════════════════════════════
-         PREHEADER (hidden preview text)
-    ════════════════════════════════════ -->
     <div style="display:none; max-height:0; overflow:hidden; font-size:1px; line-height:1px; color:#053469; opacity:0;">
         Registrations for Paradox in Margazhi '27 are now open. Explore the Sports, Cultural and Technical events and
         register today.
         &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
     </div>
 
-    <!-- ════════════════════════════════════
-         OUTERMOST WRAPPER TABLE
-    ════════════════════════════════════ -->
     <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#053469"
         background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png" class="navy-bg"
         style="background-color:#053469; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png'); background-repeat:repeat;">
@@ -151,26 +140,22 @@
                 <table role="presentation" width="600" align="center" border="0" cellpadding="0" cellspacing="0"><tr><td>
                 <![endif]-->
 
-                <!-- FRAME 1: Pink outer ring -->
                 <table role="presentation" class="main-card pink-frame" border="0" cellpadding="0" cellspacing="0"
                     width="600" bgcolor="#FF69AF"
                     style="max-width:600px; width:100%; background-color:#FF69AF; border-radius:4px; overflow:hidden;">
                     <tr>
                         <td style="padding: 5px;" bgcolor="#FF69AF">
 
-                            <!-- FRAME 2: White inner ring -->
                             <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0"
                                 bgcolor="#FFFFFF" style="background-color:#FFFFFF;">
                                 <tr>
                                     <td style="padding: 4px;" bgcolor="#FFFFFF">
 
-                                        <!-- FRAME 3: Canvas -->
                                         <table role="presentation" width="100%" border="0" cellpadding="0"
                                             cellspacing="0" bgcolor="#F8E9D9"
                                             background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_paper_tile.png" class="paper-bg"
                                             style="background-color:#F8E9D9; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_paper_tile.png'); background-repeat:repeat;">
 
-                                            <!-- HEADER BAR -->
                                             <tr>
                                                 <td align="center" bgcolor="#053469" class="navy-bg" background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png"
                                                     style="background-color:#053469; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png'); padding:9px 10px 7px 10px; border-bottom:3px solid #FF69AF; font-size:0; line-height:0;">
@@ -178,7 +163,6 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- LOGO BANNER -->
                                             <tr>
                                                 <td align="center" bgcolor="#053469" class="navy-bg" background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png"
                                                     style="background-color:#053469; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png'); font-size:0; line-height:0;">
@@ -186,7 +170,6 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- Tape stripe -->
                                             <tr>
                                                 <td align="center" bgcolor="#F8E9D9"
                                                     style="background-color:#F8E9D9; font-size:0; line-height:0;">
@@ -194,7 +177,6 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- Category ribbon -->
                                             <tr>
                                                 <td align="center" bgcolor="#FF69AF" class="pink-frame"
                                                     style="background-color:#FF69AF; border-bottom:3px solid #053469; font-size:0; line-height:0;">
@@ -202,15 +184,11 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   MAIN BODY — CREAM PAPER    │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td class="body-pad paper-bg" align="center" bgcolor="#F8E9D9"
                                                     background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_paper_tile.png"
                                                     style="background-color:#F8E9D9; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_paper_tile.png'); background-repeat:repeat; padding: 28px 10px 30px 10px;">
 
-                                                    <!-- Headline (Teko + Staatliches graphic) -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%" style="margin-bottom:24px;">
                                                         <tr>
@@ -223,18 +201,15 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- Announcement Body Copy -->
                                                     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"
                                                         style="max-width:520px; margin:0 auto 26px auto;">
                                                         <tr>
                                                             <td align="center" style="font-size:0; line-height:0;">
-                                                                <!-- One image for all screens, so it survives pasting into a compose window -->
                                                                 <img src="https://res.cloudinary.com/jwycqoqj/image/upload/v1796635616/margazhi27v3_body_text_single.png" alt="Greetings from Team Paradox! We are pleased to announce that registrations for Paradox in Margazhi '27 are now open across all domains. Students of the IIT Madras BS Degree community are invited to register for their preferred events. Margazhi '27 brings together Sports, Cultural and Technical events, offering you the opportunity to showcase your talent, skills and competitive spirit. Explore the event line-up, choose your favourites and complete your registration using the buttons below." width="520" height="505" style="display:block; width:100%; max-width:520px; height:auto; border:0; margin:0 auto; color:#053469; font-family:Arial, sans-serif; font-size:16px; line-height:1.4; text-align:center; text-align:left;" />
                                                             </td>
                                                         </tr>
                                                     </table>
 
-                                                    <!-- Festival Date Badge -->
                                                     <table role="presentation" border="0" cellpadding="0"
                                                         cellspacing="0" width="100%" style="margin-bottom:26px;">
                                                         <tr>
@@ -247,7 +222,6 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- ── BUTTONS: Register Now + Explore Events ── -->
                                                     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" align="center"
                                                         style="max-width:456px; margin:0 auto 28px auto; table-layout:fixed;">
                                                         <tr>
@@ -262,7 +236,6 @@
                                                         </tr>
                                                     </table>
 
-                                                    <!-- ── SIGN-OFF ── -->
                                                     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
                                                         <tr>
                                                             <td align="center" style="font-size:0; line-height:0;">
@@ -279,15 +252,11 @@
                                                 </td>
                                             </tr>
 
-                                            <!-- ┌──────────────────────────────┐
-                                                 │   FOOTER                     │
-                                                 └──────────────────────────────┘ -->
                                             <tr>
                                                 <td align="center" bgcolor="#053469" class="navy-bg"
                                                     background="https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png"
                                                     style="background-color:#053469; background-image:url('https://res.cloudinary.com/jwycqoqj/image/upload/v1796633344/margazhi27v3_navy_tile.png'); padding: 24px 8px 20px 8px; border-top: 5px solid #FF69AF;">
 
-                                                    <!-- Social boxes -->
                                                     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" align="center"
                                                         style="max-width:413px; margin:0 auto 16px auto; table-layout:fixed;">
                                                         <tr>
@@ -322,13 +291,13 @@
                                                 </td>
                                             </tr>
 
-                                        </table><!-- /frame 3 -->
+                                        </table>
                                     </td>
                                 </tr>
-                            </table><!-- /frame 2 -->
+                            </table>
                         </td>
                     </tr>
-                </table><!-- /frame 1 / poster -->
+                </table>
 
                 <!--[if mso]>
                 </td></tr></table>

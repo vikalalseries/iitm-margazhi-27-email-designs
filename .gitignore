@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+students.csv
+students.xlsx
+sent_log.csv
+preview.html
