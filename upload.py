@@ -19,7 +19,7 @@ import urllib.request
 from pathlib import Path
 
 FILES = [
-    "assets_v4",
+    "E:\Paradox Team\Email Announcement\iitm-margazhi-27-email-designs\Email\assets_v4_dates\margazhi27v4jan_date_badge.png",
 ]
 
 HERE = Path(__file__).resolve().parent
