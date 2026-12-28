@@ -22,7 +22,7 @@ const message = (id, width) => `<div class="asset message ${id.includes('mobile'
 <p>Paradox in Margazhi brings together a diverse range of <b>Cultural, Esports, and Technical events</b>, offering students an opportunity to showcase their talents, demonstrate their skills, and embrace the spirit of healthy competition.</p>
 <p>Please note that certain events and preliminary rounds may take place before the official fest dates, while some competitions may require early submissions. Participants are encouraged to carefully review the respective event guidelines and timelines.</p>
 <p>Upon successful registration, you will receive a <b>confirmation email</b>, which will serve as official confirmation of your registration for the respective event.</p>
-<p class="note">Explore the events, pick your favourites, and click the button below to register and be a part of Paradox in Margazhi ’27!</p>
+<p>Explore the events, pick your favourites, and click the button below to register and be a part of Paradox in Margazhi ’27!</p>
 </div>`;
 
 const dia = '<i class="d"></i>';
@@ -50,22 +50,21 @@ body { margin:0; width:700px; color:${CREAM}; font-family:'Khand'; }
 #warm_regards { width:120px; text-align:center; font-size:22px; line-height:26px; color:${CREAM}; }
 #signoff { width:220px; text-align:center; font-family:'Staatliches'; font-size:33px; line-height:37px; letter-spacing:2px; color:${CREAM}; }
 #signoff span { color:${PINK}; }
-#date_badge { width:440px; height:114px; border-radius:14px; background:#3A1B2D; position:relative; text-align:center; }
+#date_badge { width:440px; height:96px; border-radius:14px; background:#3A1B2D; position:relative; text-align:center; }
 #date_badge::before { content:''; position:absolute; inset:6px; border:1.5px solid ${PINK}; border-radius:10px; }
-#date_badge .k { position:absolute; top:19px; left:0; right:0; font-family:'Unbounded'; font-weight:800; font-size:11px; letter-spacing:2.5px; color:${PINK}; }
-#date_badge .m { position:absolute; top:38px; left:0; right:0; font-family:'Staatliches'; font-size:40px; line-height:44px; letter-spacing:1px; color:${CREAM}; }
-#date_badge .s { position:absolute; top:85px; left:0; right:0; font-family:'Unbounded'; font-weight:500; font-size:9.5px; letter-spacing:1px; color:${LILAC}; }
+#date_badge .m { position:absolute; top:20px; left:0; right:0; font-family:'Staatliches'; font-size:40px; line-height:44px; letter-spacing:1px; color:${CREAM}; }
+#date_badge .s { position:absolute; top:68px; left:0; right:0; font-family:'Unbounded'; font-weight:500; font-size:9.5px; letter-spacing:1px; color:${LILAC}; }
 #ribbon { width:578px; height:32px; display:flex; align-items:center; justify-content:center; gap:18px; font-family:'Staatliches'; font-size:23px; letter-spacing:2.5px; color:${BLACK}; }
 #ribbon .d { width:8px; height:14px; background:${BLACK}; transform:skewX(0); clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%); display:inline-block; }
 #ribbon .d.s { width:5px; height:9px; }
 </style>
-<div class="asset" id="headline"><div class="eyebrow">PARADOX IN MARGAZHI '27</div><span class="l">REGISTRATIONS</span><span class="l second">ARE NOW <span class="o">OPEN</span></span></div>
+<div class="asset" id="headline"><div class="eyebrow">PARADOX IN MARGAZHI '27</div><span class="l">REGISTRATIONS</span><span class="l second">ARE NOW <span class="o">LIVE</span></span></div>
 ${message('body_text', 488)}
 ${message('body_text_mobile', 320)}
 <div class="asset btn" id="btn_register">Register Now</div>
 <div class="asset" id="warm_regards">Warm regards,</div>
 <div class="asset" id="signoff">TEAM <span>PARADOX</span></div>
-<div class="asset" id="date_badge"><div class="k">SAVE THE DATE</div><div class="m">23 – 26 JANUARY</div><div class="s">PARADOX &nbsp;•&nbsp; IIT MADRAS BS DEGREE</div></div>
+<div class="asset" id="date_badge"><div class="m">23 – 26 JANUARY</div><div class="s">PARADOX &nbsp;•&nbsp; IIT MADRAS BS DEGREE</div></div>
 <div class="asset" id="ribbon"><i class="d s"></i><i class="d"></i><span>SPORTS &nbsp;•&nbsp; CULTURALS &nbsp;•&nbsp; TECHNICALS</span><i class="d"></i><i class="d s"></i></div>
 <script>
 function fit() { // size each headline line so REGISTRATIONS is 450px wide
@@ -122,7 +121,7 @@ const assets = await evaluate(`(async () => {
 const only = process.argv.slice(2); // optional asset ids, e.g. body_text body_text_mobile
 for (const { id, x, y, width, height } of assets.filter(a => !only.length || only.includes(a.id))) {
     // body copy is large: 2x (desktop) / 2.5x (mobile) stays sharp at a fraction of the 3x size
-    const scale = { body_text: 2 / 3, body_text_mobile: 2.5 / 3 }[id] || 1;
+    const scale = { body_text: 2 / 3, body_text_mobile: 2.5 / 3, headline: 2 / 3, date_badge: 2 / 3 }[id] || 1;
     const shot = await send('Page.captureScreenshot', {
         format: 'png', captureBeyondViewport: true, clip: { x, y, width, height, scale },
     });
