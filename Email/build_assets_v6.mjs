@@ -21,8 +21,7 @@ const message = (id, width) => `<div class="asset message ${id.includes('mobile'
 <p>Event registrations for <b>Paradox in Margazhi ’27</b> are now officially open across all domains! Students can register for their preferred events and become a part of this exciting celebration of the IIT Madras BS Degree community.</p>
 <p>Paradox in Margazhi brings together a diverse range of <b>Cultural, Esports, and Technical events</b>, offering students an opportunity to showcase their talents, demonstrate their skills, and embrace the spirit of healthy competition.</p>
 <p>Please note that certain events and preliminary rounds may take place before the official fest dates, while some competitions may require early submissions. Participants are encouraged to carefully review the respective event guidelines and timelines.</p>
-<p>Upon successful registration, you will receive a <b>confirmation email</b>, which will serve as official confirmation of your registration for the respective event.</p>
-<p>Explore the events, pick your favourites, and click the button below to register and be a part of Paradox in Margazhi ’27!</p>
+<p class="pink">Upon successful registration, you will receive a <b>confirmation email</b>, which will serve as official confirmation of your registration for the respective event.</p>
 </div>`;
 
 const dia = '<i class="d"></i>';
@@ -38,6 +37,7 @@ body { margin:0; width:700px; color:${CREAM}; font-family:'Khand'; }
 .message h1 { font-family:'Staatliches'; font-weight:400; color:${PINK}; font-size:27px; line-height:1.15; letter-spacing:0.8px; margin:0 0 12px 0; }
 .message p { margin:0 0 12px 0; } .message p:last-child { margin:0; }
 .message b { font-weight:700; color:${WHITE}; } .message b.s { color:${BLUE}; } .message b.c { color:${PINK}; }
+.message p.pink, .message p.pink b { color:${PINK}; }
 .message p.note { color:${PINK}; font-weight:700; margin-top:14px; }
 .message.mobile { font-size:19.6px; } .message.mobile h1 { font-size:24.5px; }
 /* headline: lighter Teko weight (500, was 700) */
@@ -58,7 +58,7 @@ body { margin:0; width:700px; color:${CREAM}; font-family:'Khand'; }
 #ribbon .d { width:8px; height:14px; background:${BLACK}; transform:skewX(0); clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%); display:inline-block; }
 #ribbon .d.s { width:5px; height:9px; }
 </style>
-<div class="asset" id="headline"><div class="eyebrow">PARADOX IN MARGAZHI '27</div><span class="l">REGISTRATIONS</span><span class="l second">ARE NOW <span class="o">LIVE</span></span></div>
+<div class="asset" id="headline"><div class="eyebrow">PARADOX IN MARGAZHI '27</div><span class="l">EVENTS ARE</span><span class="l second">NOW <span class="o">LIVE</span></span></div>
 ${message('body_text', 488)}
 ${message('body_text_mobile', 320)}
 <div class="asset btn" id="btn_register">Register Now</div>
@@ -67,7 +67,7 @@ ${message('body_text_mobile', 320)}
 <div class="asset" id="date_badge"><div class="m">23 – 26 JANUARY</div><div class="s">PARADOX &nbsp;•&nbsp; IIT MADRAS BS DEGREE</div></div>
 <div class="asset" id="ribbon"><i class="d s"></i><i class="d"></i><span>SPORTS &nbsp;•&nbsp; CULTURALS &nbsp;•&nbsp; TECHNICALS</span><i class="d"></i><i class="d s"></i></div>
 <script>
-function fit() { // size each headline line so REGISTRATIONS is 450px wide
+function fit() { // size each headline line so EVENTS ARE is 450px wide
   const ls = [...document.querySelectorAll('#headline .l')];
   let size = 96; ls[0].style.fontSize = size + 'px';
   size = size * 450 / ls[0].getBoundingClientRect().width;
